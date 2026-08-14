@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+:root {
+	--cu-navy: #1B2138;
+	--cu-navy-deep: #0F1425;
+	--cu-charcoal: #3A3F4B;
+	--cu-card: #FFFFFF;
+	--cu-accent: #6C6FA8;
+	--cu-placeholder: #A0A0A0;
+	--cu-input-border: #E0E0E0;
+	--cu-label: #1B2138;
+	--cu-footer: rgba(255, 255, 255, 0.6);
+}
+
+html,
+body,
+#root {
+	min-height: 100%;
+}
+
+body {
+	margin: 0;
+	background: var(--cu-charcoal);
+	font-family: 'Poppins', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+input::placeholder {
+	color: var(--cu-placeholder);
+}
+
+.cu-topbar {
+	background: var(--cu-navy);
+}
+
+.cu-card {
+	background: var(--cu-card);
+	border: 1px solid var(--cu-input-border);
+	border-radius: 24px;
+	box-shadow: 0 10px 24px rgba(15, 20, 37, 0.08);
+}
+
+.cu-input {
+	height: 50px;
+	border: 1px solid var(--cu-input-border);
+	border-radius: 12px;
+	padding: 0 14px;
+	font-size: 15px;
+}
+
+.cu-label {
+	color: var(--cu-label);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.cu-link {
+	color: var(--cu-accent);
+}
+
+.cu-primary-button {
+	background: linear-gradient(180deg, var(--cu-navy) 0%, var(--cu-navy-deep) 100%);
+	color: #fff;
+	height: 50px;
+	border-radius: 12px;
+	font-weight: 600;
+}

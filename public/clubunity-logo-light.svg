@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" role="img" aria-label="Club Unity logo">
+  <g fill="none" stroke="#F8FAFC" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 25v54" stroke-width="12"/>
+    <path d="M117 50a47 47 0 1 0 67 0" stroke-width="12"/>
+  </g>
+  <text x="150" y="132" text-anchor="middle" fill="#F8FAFC" font-size="38" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="2">CLUB UNITY</text>
+</svg>

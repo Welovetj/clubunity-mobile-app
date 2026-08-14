@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ClubUnity Member App</string>
+    <string name="title_activity_main">ClubUnity Member App</string>
+    <string name="package_name">com.clubunity.memberapp</string>
+    <string name="custom_url_scheme">com.clubunity.memberapp</string>
+</resources>
